@@ -1,0 +1,90 @@
+*{
+  text-decoration: none;
+  /* border: 1px solid black; */
+}
+
+.navbar-brand img {
+  height: 50px;
+}
+
+.nav-link:hover{
+  color: black;
+}
+
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.view{
+  background-color: #FCC820;
+  border-radius: 20px;
+}
+
+.view:hover{
+  background-color: #f7d462;
+}
+.service-card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease-in-out;
+}
+
+.section-title {
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.footer {
+  background-color: #212529;
+  color: #fff;
+  padding: 40px 0;
+}
+
+.footer a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  color: #fff;
+}
+
+.subscribe-input {
+  border-radius: 0;
+  border-right: none;
+}
+
+.social-icons img {
+  height: 30px;
+  margin-right: 10px;
+}
+
+.div1, .div2, .div3, .div4{
+  background-color: #F6F6F6;
+  font-size: small;
+  padding: 20px;
+  /* border: 10px solid black; */
+}
+
+.logo-con{
+  background-color: #F6F6F6;
+  padding: 50px;
+}
+
+.parent-div{
+  background-color: #fff;
+  padding: 20px;
+}
+
+.blackdiv{
+  background-color: #2C3741;
+}
+
+@media (min-width:768px) {
+  .div1, .div2, .div3, .div4{
+    padding: 60px;
+  }
+  
+}
